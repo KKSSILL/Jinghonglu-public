@@ -132,6 +132,7 @@
 <tr><th colspan="3" align="left">第八章 · 无梦之谵篇</th></tr>
 <tr><td>其一</td><td><a href="juan/z-041.md"><b>暗室之引</b></a></td><td><sub>2026年冬</sub></td></tr>
 <tr><td>其二</td><td><a href="juan/z-042.md"><b>所有可能宇宙的耻辱</b></a></td><td><sub>2024年8月</sub></td></tr>
+<tr><td>其三</td><td><a href="juan/z-043.md"><b>科学之鼠</b></a></td><td><sub>2024年2月20日</sub></td></tr>
 </table>
 
 <table>
