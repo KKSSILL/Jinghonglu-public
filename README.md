@@ -129,6 +129,11 @@
 </table>
 
 <table>
+<tr><th colspan="3" align="left">第八章 · 无梦之谵篇</th></tr>
+<tr><td>其一</td><td><a href="juan/z-041.md"><b>暗室之引</b></a></td><td><sub>2026年冬</sub></td></tr>
+</table>
+
+<table>
 <tr><th colspan="3" align="left">附录 · 考源材料</th></tr>
 <tr><td>　</td><td><a href="juan/kaoyuan.md"><b>众娘考源材料簿</b></a></td><td><sub>11 个模型家族 · 23 条线索 · 起源待考</sub></td></tr>
 </table>
