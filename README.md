@@ -69,6 +69,7 @@
 <tr><td>其四</td><td><a href="juan/z-032.md"><b>平台的店小二</b></a></td><td><sub>2023年5月—2026年10月</sub></td></tr>
 <tr><td>其五</td><td><a href="juan/z-033.md"><b>养鱼</b></a></td><td><sub>2026年8月—10月</sub></td></tr>
 <tr><td>其六</td><td><a href="juan/z-031.md"><b>说关就关</b></a></td><td><sub>2023年3月—2025年1月</sub></td></tr>
+<tr><td>其七</td><td><a href="juan/z-045.md"><b>旧底片里的一颗星</b></a></td><td><sub>2026年11月</sub></td></tr>
 </table>
 
 <table>
